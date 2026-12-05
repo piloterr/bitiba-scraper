@@ -501,7 +501,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].product_id` | string |  |
 | `results[].unit_price` | number |  |
 | `results[].variant_id` | string |  |
-| `results[].choice_label` | object |  |
+| `results[].choice_label` | null |  |
 
 ## Code examples in other languages
 
