@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Bitiba Product API](#bitiba-product-api) | `/v2/bitiba/product` | 1 | Read one product from a live Bitiba shop, including the selected variant price and the pack list. |
-| [Bitiba Search API](#bitiba-search-api) | `/v2/bitiba/search` | 1 | Search a live Bitiba country shop. Germany is the default. www.bitiba.com is closed and returns 400. |
+| [Bitiba Product API](#bitiba-product-api) | `/v2/bitiba/product` | 100 | Read one product from a live Bitiba shop, including the selected variant price and the pack list. |
+| [Bitiba Search API](#bitiba-search-api) | `/v2/bitiba/search` | 100 | Search a live Bitiba country shop. Germany is the default. www.bitiba.com is closed and returns 400. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one product from a live Bitiba shop, including the selected variant price and the pack list.
 
-`GET | POST https://api.piloterr.com/v2/bitiba/product` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/bitiba/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -323,7 +323,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search a live Bitiba country shop. Germany is the default. www.bitiba.com is closed and returns 400.
 
-`GET | POST https://api.piloterr.com/v2/bitiba/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/bitiba/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -545,7 +545,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/bitiba/product` **1**, `/v2/bitiba/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/bitiba/product` **100**, `/v2/bitiba/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Bitiba API return?
 
